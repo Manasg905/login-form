@@ -1,0 +1,45 @@
+.welcome-container {
+  text-align: center;
+  margin: 15vh auto;
+  padding: 20px;
+  max-width: 400px;
+}
+
+.btn, .btn-outline {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn {
+  background: purple;
+  color: #fff;
+  border: none;
+}
+
+.btn:hover {
+  background: #5e0094;
+}
+
+.btn-outline {
+  background: #fff;
+  color: purple;
+  border: 2px solid purple;
+}
+
+.btn-outline:hover {
+  background: purple;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .welcome-container {
+    margin: 10vh 20px;
+  }
+}
